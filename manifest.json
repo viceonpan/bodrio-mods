@@ -1,0 +1,19 @@
+{
+  "name": "Bodrio Mods",
+  "mods": [
+    {
+      "id": "viceonpan.bodrio-hub",
+      "name": "Bodrio Mod Hub",
+      "description": "Instala y actualiza todos mis mods desde el juego.",
+      "version": "1.0.0",
+      "url": "mods/viceonpan.bodrio-hub.geode"
+    },
+    {
+      "id": "viceonpan.bodrio-demonlist",
+      "name": "Bodrio Demon List",
+      "description": "Muestra la Bodrio Demon List (top 1, top 2...) en el juego.",
+      "version": "1.0.0",
+      "url": "mods/viceonpan.bodrio-demonlist.geode"
+    }
+  ]
+}
