@@ -2,21 +2,21 @@
   "difficulties": {
     "extreme-plus": {
       "name": "Extreme+",
-      "icon": "difficulties/agnes.png",
+      "icon": "difficulties/extreme-plus.png",
       "scale": 1.0,
       "offsetX": 0,
       "offsetY": 0
     },
     "insane-minus": {
       "name": "Insane-",
-      "icon": "difficulties/agnes.png",
+      "icon": "difficulties/insane-minus.png",
       "scale": 1.0,
       "offsetX": 0,
       "offsetY": 0
     }
   },
   "levels": {
-    "4706930": "extreme-plus"
+    "10565740": "extreme-plus"
   },
   "groups": {
     "insane-minus": []

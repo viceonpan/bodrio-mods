@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dificultades | Bodrio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lilita+One&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <a class="gd-btn small grey" href="../">&larr; Volver</a>
+  <h1 class="gold">Dificultades</h1>
+  <div id="authbox"></div>
+</header>
+
+<main class="wrap">
+  <section id="setup" class="panel" hidden>
+    <h2 class="gold">Falta configurar Firebase</h2>
+    <p>Abre <code>submit/firebase-config.js</code> y pega la configuracion de tu proyecto. Los pasos estan en <code>SETUP.md</code>.</p>
+  </section>
+
+  <section id="app" class="panel" hidden>
+    <nav class="tabs" role="tablist">
+      <button class="tab active" role="tab" aria-selected="true" data-tab="submit" id="tab-submit">Mandar dificultad</button>
+      <button class="tab" role="tab" aria-selected="false" data-tab="list" id="tab-list">Lista <span id="count" class="pill">0</span></button>
+    </nav>
+
+    <div id="mod-strip" class="mod-strip" hidden>
+      <span class="outline">Modo moderador</span>
+      <button id="sync" class="gd-btn small" type="button">Sincronizar dificultades</button>
+    </div>
+
+    <div id="view-submit" role="tabpanel" aria-labelledby="tab-submit">
+      <form id="form" novalidate>
+        <label class="lbl" for="level-id">ID del nivel</label>
+        <input id="level-id" class="gd-input" inputmode="numeric" autocomplete="off" maxlength="10" placeholder="Ej: 4706930">
+
+        <div class="lbl" id="diff-label">Dificultad</div>
+        <div id="picker" class="picker" role="radiogroup" aria-labelledby="diff-label"></div>
+
+        <label class="lbl" for="who">Tu nombre (opcional)</label>
+        <input id="who" class="gd-input" maxlength="32" autocomplete="off" placeholder="Para que se sepa quien la propuso">
+
+        <div class="center"><button id="send" class="gd-btn big" type="submit">Enviar</button></div>
+      </form>
+    </div>
+
+    <div id="view-list" role="tabpanel" aria-labelledby="tab-list" hidden>
+      <input id="search" class="gd-input" type="search" autocomplete="off" placeholder="Buscar por ID o dificultad..." aria-label="Buscar">
+      <div id="list" class="list" aria-live="polite"></div>
+    </div>
+  </section>
+</main>
+
+<div id="modal-root"></div>
+<script type="module" src="app.js"></script>
+</body>
+</html>
