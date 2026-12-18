@@ -13,6 +13,7 @@
       "name": "Bodrio Demon List",
       "description": "Muestra la Bodrio Demon List (top 1, top 2...) en el juego.",
       "version": "1.0.0",
+      "icon": "icons/"viceonpan.bodrio-demonlist.geode.jpg",
       "url": "mods/viceonpan.bodrio-demonlist.geode"
     }
   ]
