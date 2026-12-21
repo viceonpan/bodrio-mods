@@ -13,8 +13,28 @@
       "name": "Bodrio Demon List",
       "description": "Muestra la Bodrio Demon List (top 1, top 2...) en el juego.",
       "version": "1.0.0",
-      "icon": "icons/"viceonpan.bodrio-demonlist.geode.jpg",
       "url": "mods/viceonpan.bodrio-demonlist.geode"
+    },
+    {
+      "id": "viceonpan.custom-difficulties.geode",
+      "name": "Bodrio Custom Difficulties",
+      "description": "cambia las dificultades a partir de un servidor.",
+      "version": "1.0.0",
+      "url": "mods/viceonpan.custom-difficulties.geode"
+    },
+    {
+      "id": "anticroom.antics-counter.geode",
+      "name": "Antics Counter",
+      "description": "Escanea y juega frame perfects, (ROBADO POR TENM12)",
+      "version": "1.0.0",
+      "url": "mods/anticroom.antics-counter.geode"
+    },
+    {
+      "id": "baha.auto-deco.geode",
+      "name": "Baha Auto Deco",
+      "description": "Decorador automatico de niveles de paga, (ROBADO POR TENM12)",
+      "version": "1.0.0",
+      "url": "mods/baha.auto-deco.geode"
     }
   ]
 }
