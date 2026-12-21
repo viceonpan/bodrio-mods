@@ -235,7 +235,12 @@ async function deleteLevel(l) {
   const yes = await showConfirm('Borrar', ['Vas a borrar la dificultad «' + name + '» del nivel ' + l.id + '.', 'Despues se podra enviar una nueva para ese nivel.']);
   if (!yes) return;
   try {
-    await fb.fs.deleteDoc(fb.fs.doc(fb.db, 'levels', l.id));
+    // Se borra el nivel y se deja una marca en "deleted": asi el mod del juego se entera del borrado
+    // sin tener que volver a leer toda la lista.
+    const batch = fb.fs.writeBatch(fb.db);
+    batch.delete(fb.fs.doc(fb.db, 'levels', l.id));
+    batch.set(fb.fs.doc(fb.db, 'deleted', l.id), { at: fb.fs.serverTimestamp() });
+    await batch.commit();
   } catch (e) {
     await showAlert('Error', 'No se pudo borrar (' + (e.code || e.message) + ').', 'error');
   }
