@@ -1,22 +1,22 @@
 {
   "difficulties": {
-    "extreme-plus": {
-      "name": "Extreme+",
+    "agnes": {
+      "name": "agnes",
       "icon": "difficulties/agnes.png",
       "scale": 1.0,
       "offsetX": 0,
       "offsetY": 0
     },
-    "insane-minus": {
-      "name": "Insane-",
-      "icon": "difficulties/insane-minus.png",
+    "doggie": {
+      "name": "doggie",
+      "icon": "difficulties/dogie.png",
       "scale": 1.0,
       "offsetX": 0,
       "offsetY": 0
     }
   },
   "levels": {
-    "10565740": "extreme-plus"
+    "149992717": "doggie"
   },
   "groups": {
     "insane-minus": []
