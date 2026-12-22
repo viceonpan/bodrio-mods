@@ -19,14 +19,14 @@
       "id": "viceonpan.custom-difficulties",
       "name": "Bodrio Custom Difficulties",
       "description": "cambia las dificultades a partir de un servidor.",
-      "version": "1.0.5",
+      "version": "1.0.0",
       "url": "mods/viceonpan.custom-difficulties.geode"
     },
     {
       "id": "anticroom.antics-counter",
       "name": "Antics Counter",
       "description": "Escanea y juega frame perfects. (ROBADO POR TENM12)",
-      "version": "1.0.0",
+      "version": "1.0.0-beta.18",
       "url": "mods/anticroom.antics-counter.geode"
     },
     {
