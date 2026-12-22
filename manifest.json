@@ -9,9 +9,9 @@
       "url": "mods/viceonpan.bodrio-hub.geode"
     },
     {
-      "id": "viceonpan.bodrio-demonlist",
-      "name": "Bodrio Demon List",
-      "description": "Muestra la Bodrio Demon List (top 1, top 2...) en el juego.",
+      "id": "",
+      "name": "Jade",
+      "description": ".",
       "version": "1.0.0",
       "url": "mods/viceonpan.bodrio-demonlist.geode"
     },
@@ -19,7 +19,7 @@
       "id": "viceonpan.custom-difficulties",
       "name": "Bodrio Custom Difficulties",
       "description": "cambia las dificultades a partir de un servidor.",
-      "version": "1.0.0",
+      "version": "1.0.5",
       "url": "mods/viceonpan.custom-difficulties.geode"
     },
     {
