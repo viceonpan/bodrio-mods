@@ -35,6 +35,13 @@
       "description": "El original Megahack de 6.99 USD, gratis. (ROBADO POR TENM12)",
       "version": "9.2.0-beta.3",
       "url": "mods/ephs.nolog-megahack.geode"
+    }, 
+    {
+      "id": "absolllute.megahack",
+      "name": "Mobile Megahack",
+      "description": "El original Megahack de 6.99 USD, gratis. (ROBADO POR TENM12), (SOLO PARA TELEFONO)",
+      "version": "9.2.0-beta.3",
+      "url": "mods/absolllute.megahack.geode"
     }
   ]
 }
