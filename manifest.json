@@ -9,11 +9,11 @@
       "url": "mods/viceonpan.bodrio-hub.geode"
     },
     {
-      "id": "",
-      "name": "Jade",
-      "description": ".",
-      "version": "1.0.0",
-      "url": "mods/viceonpan.bodrio-demonlist.geode"
+      "id": "yf.auto-decorator",
+      "name": "Damian's Auto Deco",
+      "description": "best auto deco.",
+      "version": "2.0.8",
+      "url": "mods/yf.auto-decorator.geode"
     },
     {
       "id": "viceonpan.custom-difficulties",
@@ -25,16 +25,17 @@
     {
       "id": "anticroom.antics-counter",
       "name": "Antics Counter",
-      "description": "Escanea y juega frame perfects, (ROBADO POR TENM12)",
+      "description": "Escanea y juega frame perfects. (ROBADO POR TENM12)",
       "version": "1.0.0",
       "url": "mods/anticroom.antics-counter.geode"
     },
     {
-      "id": "baha.auto-deco",
-      "name": "Baha Auto Deco",
-      "description": "Decorador automatico de niveles de paga, (ROBADO POR TENM12)",
-      "version": "1.0.0",
-      "url": "mods/baha.auto-deco.geode"
+      "id": "ephs.nolog-megahack",
+      "name": "Megahack",
+      "description": "El original Megahack de 6.99 USD, gratis. (ROBADO POR TENM12)",
+      "version": "9.2.0-beta.3",
+      "url": "mods/ephs.nolog-megahack.geode"
+      "
     }
   ]
 }
