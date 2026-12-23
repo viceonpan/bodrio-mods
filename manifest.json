@@ -7,7 +7,7 @@
       "description": "Instala y actualiza todos mis mods desde el juego.",
       "version": "1.1.1",
       "url": "mods/viceonpan.bodrio-hub.geode",
-      "icon": "icons/bodriohub.png"
+      "icon": "icons/viceonpan.bodrio-hub"
     },
     {
       "id": "yf.auto-decorator",
