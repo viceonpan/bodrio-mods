@@ -7,6 +7,7 @@
       "description": "Instala y actualiza todos mis mods desde el juego.",
       "version": "1.0.0",
       "url": "mods/viceonpan.bodrio-hub.geode"
+      "icon": "icons/bodriohub.png"
     },
     {
       "id": "yf.auto-decorator",
@@ -14,6 +15,7 @@
       "description": "best auto deco.",
       "version": "2.0.8",
       "url": "mods/yf.auto-decorator.geode"
+      "icon": "icons/autodeco.png"
     },
     {
       "id": "viceonpan.custom-difficulties",
@@ -21,6 +23,7 @@
       "description": "cambia las dificultades a partir de un servidor.",
       "version": "1.0.0",
       "url": "mods/viceonpan.custom-difficulties.geode"
+      "icon": "icons/diff.png"
     },
     {
       "id": "anticroom.antics-counter",
@@ -28,6 +31,7 @@
       "description": "Escanea y juega frame perfects. (ROBADO POR TENM12)",
       "version": "1.0.0-beta.18",
       "url": "mods/anticroom.antics-counter.geode"
+      "icon": "icons/counter.png"
     },
     {
       "id": "ephs.nolog-megahack",
@@ -35,6 +39,7 @@
       "description": "El original Megahack de 6.99 USD, gratis. (ROBADO POR TENM12)",
       "version": "9.2.0-beta.3",
       "url": "mods/ephs.nolog-megahack.geode"
+      "icon": "icons/megahack.png"
     }, 
     {
       "id": "absolllute.megahack",
@@ -42,6 +47,7 @@
       "description": "El original Megahack de 6.99 USD, gratis. (ROBADO POR TENM12), (SOLO PARA TELEFONO)",
       "version": "9.2.0-beta.3",
       "url": "mods/absolllute.megahack.geode"
+      "icon": "icons/mobilemegahack.png"
     }
   ]
 }
